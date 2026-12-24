@@ -12,12 +12,12 @@ Path boyunca ürettiğim 12 repoyu işe başvuru setine çevirdim ve vitrindeki 
 
 ## Pinlenen 6 repo
 
+- [student-exam-tracker](https://github.com/0Ens/student-exam-tracker)
+- [beauty-center-booking](https://github.com/0Ens/beauty-center-booking)
 - [development-10-deployment-ve-docker](https://github.com/0Ens/development-10-deployment-ve-docker)
-- [swe101-development-12-rol-turu-embedded-game](https://github.com/0Ens/swe101-development-12-rol-turu-embedded-game)
-- [development-11-rol-turu-mobile](https://github.com/0Ens/development-11-rol-turu-mobile)
 - [development-08-auth-ve-guvenlik-temelleri](https://github.com/0Ens/development-08-auth-ve-guvenlik-temelleri)
-- [development-05-javascript-dom-fetch](https://github.com/0Ens/development-05-javascript-dom-fetch)
 - [swe101-development-02-veri-yapilari-algoritmik-dusunme](https://github.com/0Ens/swe101-development-02-veri-yapilari-algoritmik-dusunme)
+- [swe101-development-12-rol-turu-embedded-game](https://github.com/0Ens/swe101-development-12-rol-turu-embedded-game)
 
 ## Canlı URL'ler
 
@@ -64,5 +64,5 @@ npm run cv
 ## Ne öğrendim
 
 - Düzenli bir GitHub profili, LinkedIn ve CV'nin nasıl hazırlanacağını öğrendim. Bunların İK tarafından nasıl görüldüğünü, hangi bilgilerin gerektiğini ve nasıl bir düzende olması gerektiğini gördüm.
-- Hangi teknolojilerde gerçekten iyi olduğumu değerlendirmeyi öğrendim. Mülakatta anlatmakta zorlanacağımı düşündüğüm SQL, JWT, bcrypt ve Docker gibi teknolojileri CV'nin Skills bölümüne yazmadım, kendimi geliştirdikçe ekleyeceğim.
+- Hangi teknolojilerde gerçekten iyi olduğumu değerlendirmeyi öğrendim. Mülakatta anlatmakta zorlanacağımı düşündüğüm SQL, JWT, bcrypt ve Docker gibi teknolojileri ilk sürümde (Ekim 2026) CV'nin Skills bölümüne yazmadım. Kendimi geliştirince SQL ve JWT'yi Aralık 2026'da ekledim.
 - Profesyonel görünümümü nasıl yöneteceğimi öğrendim. İyi olduğum teknolojileri ve projelerimi bu mecralarda göstermeye çalıştım.

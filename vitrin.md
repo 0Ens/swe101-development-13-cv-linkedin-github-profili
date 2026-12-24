@@ -21,7 +21,16 @@ Test sayıları README'lerden alınmadı: 30.10.2026'da her repo temiz kurulup `
 
 Not: 07'de 15 API testi eskimiş olduğu için düşüyordu. Düzeltirken testler, SQLite'a geçişte kaybolan `GET /notes?q=` aramasını da yakaladı; ikisi de giderildi.
 
-## Pin seçimi
+## Güncel pinler (Aralık 2026)
+
+Path'ten sonra yaptığım iki proje, 05 ve 11'in yerine pinlendi. 10, 08, 02 ve 12 aşağıdaki gerekçelerle duruyor.
+
+| Repo | Neden seçildi |
+|------|---------------|
+| [student-exam-tracker](https://github.com/0Ens/student-exam-tracker) | Express, PostgreSQL ve React ile canlı bir ders projesi; 209 otomatik testi var. |
+| [beauty-center-booking](https://github.com/0Ens/beauty-center-booking) | Next.js ve Supabase ile canlı bir randevu sitesi; çift randevuyu veritabanı engelliyor, 130 testi var. |
+
+## İlk pin seçimi (Ekim 2026)
 
 | Pin | Repo | Neden seçildi |
 |-----|------|---------------|
